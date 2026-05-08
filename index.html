@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>115年AI工具應用工作坊 - 報名系統</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        body { font-family: 'Noto Sans TC', sans-serif; background-color: #f8fafc; }
+        .gradient-bg { background: linear-gradient(135deg, #1e293b 0%, #334155 100%); }
+        .card { background: white; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); }
+        .section-title { @apply text-2xl font-bold text-slate-800 mb-4 flex items-center border-b pb-2; }
+    </style>
+</head>
+<body class="pb-12">
+
+    <!-- Header -->
+    <header class="gradient-bg text-white py-12 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <h1 class="text-3xl md:text-4xl font-bold mb-4">農業部桃園區農業改良場</h1>
+            <h2 class="text-2xl md:text-3xl font-light opacity-90">AI 工具應用工作坊</h2>
+            <div class="mt-8 flex flex-wrap justify-center gap-4 text-sm">
+                <span class="bg-white/20 px-4 py-2 rounded-full"><i class="far fa-calendar-alt mr-2"></i>115年6月1日 (星期)</span>
+                <span class="bg-white/20 px-4 py-2 rounded-full"><i class="fas fa-clock mr-2"></i>09:30 - 16:30</span>
+                <span class="bg-white/20 px-4 py-2 rounded-full"><i class="fas fa-map-marker-alt mr-2"></i>本場 238 會議室</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 -mt-8">
+        
+        <!-- 課程目的 -->
+        <section class="card p-8 mb-8">
+            <h3 class="section-title">
+                <i class="fas fa-bullseye text-blue-600 mr-3"></i>課程目的
+            </h3>
+            <p class="text-slate-600 leading-relaxed text-lg">
+                為強化同仁對生成式人工智慧之基礎認識，達成數位賦能，本工作坊以精要之原理說明與操作演練，使學員理解大型語言模型、提示設計與檢索增強生成等核心概念，並運用農業部或本場資源及開源工具實作雲端及地端AI模型佈署，協助建立使用職能、態度與風險意識，作為同仁未來持續自學並善用AI於工作實務之入門基礎。
+            </p>
+        </section>
+
+        <!-- 課前須知 -->
+        <section class="card p-8 mb-8 border-l-8 border-amber-500">
+            <h3 class="section-title text-amber-700">
+                <i class="fas fa-exclamation-circle text-amber-500 mr-3"></i>課前須知
+            </h3>
+            <div class="grid md:grid-cols-2 gap-6 text-slate-700">
+                <div class="space-y-3">
+                    <p class="font-bold border-b pb-1">基本準備：</p>
+                    <ul class="list-disc ml-5 space-y-1">
+                        <li>Google 帳號及場內企業版帳號</li>
+                        <li>自備筆記型電腦</li>
+                        <li>註冊 MaiAgent 帳號 (邀請碼: <span class="font-mono font-bold text-red-600">QJKVI9</span>)</li>
+                    </ul>
+                </div>
+                <div class="space-y-3">
+                    <p class="font-bold border-b pb-1">預先安裝程式：</p>
+                    <ul class="list-disc ml-5 space-y-1">
+                        <li><a href="https://ollama.com/" class="text-blue-600 hover:underline" target="_blank">Ollama</a></li>
+                        <li><a href="https://anythingllm.com/" class="text-blue-600 hover:underline" target="_blank">Anything LLM desktop</a></li>
+                        <li><a href="https://obsidian.md" class="text-blue-600 hover:underline" target="_blank">Obsidian</a></li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 課程表 (時程表) -->
+        <section class="card p-8 mb-8">
+            <h3 class="section-title">
+                <i class="fas fa-calendar-day text-blue-600 mr-3"></i>課程時程表
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="bg-slate-100 text-slate-700">
+                            <th class="py-3 px-4 rounded-tl-lg">時間</th>
+                            <th class="py-3 px-4">講題</th>
+                            <th class="py-3 px-4 rounded-tr-lg">主持人/主講人</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-slate-600 divide-y divide-slate-100">
+                        <tr>
+                            <td class="py-4 px-4 font-mono">09:00-09:30</td>
+                            <td class="py-4 px-4 text-slate-400">報到</td>
+                            <td class="py-4 px-4">-</td>
+                        </tr>
+                        <tr class="bg-blue-50/20">
+                            <td class="py-4 px-4 font-mono">09:30-09:40</td>
+                            <td class="py-4 px-4 font-medium">業務宣導：農業研發所涉數位資料管理約定要項說明</td>
+                            <td class="py-4 px-4">李宗樺副研究員</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4 font-mono text-blue-700 font-bold">09:40-10:30</td>
+                            <td class="py-4 px-4 font-bold text-slate-800">AI新手村：從趨勢、原理到工作應用</td>
+                            <td class="py-4 px-4">李宗樺副研究員</td>
+                        </tr>
+                        <tr class="bg-blue-50/20">
+                            <td class="py-4 px-4 font-mono">10:30-12:00</td>
+                            <td class="py-4 px-4">使用農業部 MaiAgent 雲端 RAG AI 佈署實作</td>
+                            <td class="py-4 px-4">李宗樺副研究員</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4 font-mono text-slate-400">12:00-13:00</td>
+                            <td class="py-4 px-4 text-slate-400 italic">午餐休息</td>
+                            <td class="py-4 px-4">-</td>
+                        </tr>
+                        <tr class="bg-blue-50/20">
+                            <td class="py-4 px-4 font-mono">13:00-14:00</td>
+                            <td class="py-4 px-4">Gemini 與 NotebookLM 公務情境實作</td>
+                            <td class="py-4 px-4">李宗樺副研究員</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4 font-mono">14:00-15:30</td>
+                            <td class="py-4 px-4">開源 AI 模型與地端知識庫佈署實作</td>
+                            <td class="py-4 px-4">李宗樺副研究員</td>
+                        </tr>
+                        <tr class="bg-green-50/30">
+                            <td class="py-4 px-4 font-mono">15:30-16:00</td>
+                            <td class="py-4 px-4 font-bold text-green-700">實際練習與成果分享</td>
+                            <td class="py-4 px-4">李宗樺副研究員</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 px-4 font-mono">16:00-16:30</td>
+                            <td class="py-4 px-4">Q&A、風險提醒、課後任務與問卷調查</td>
+                            <td class="py-4 px-4">李宗樺副研究員</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 報名表單 -->
+        <section id="register-section" class="card p-8 border-4 border-blue-600 shadow-2xl relative overflow-hidden">
+            <div class="absolute top-0 right-0 bg-blue-600 text-white px-4 py-1 rounded-bl-lg text-sm font-bold">
+                報名表單
+            </div>
+            
+            <h3 class="text-3xl font-bold text-slate-800 mb-8 text-center">立即參加工作坊</h3>
+            
+            <form id="registrationForm" class="space-y-6">
+                <!-- 姓名 -->
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 mb-2">1. 姓名</label>
+                    <input type="text" name="name" required 
+                           class="w-full px-4 py-3 border-2 border-slate-200 rounded-lg focus:ring-4 focus:ring-blue-100 focus:border-blue-500 outline-none transition text-lg"
+                           placeholder="請輸入姓名">
+                </div>
+
+                <!-- 單位 -->
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 mb-2">2. 單位</label>
+                    <select name="department" required 
+                            class="w-full px-4 py-3 border-2 border-slate-200 rounded-lg focus:ring-4 focus:ring-blue-100 focus:border-blue-500 outline-none transition text-lg bg-white">
+                        <option value="">-- 請選擇單位 --</option>
+                        <option value="作物改良科">作物改良科</option>
+                        <option value="作物環境科">作物環境科</option>
+                        <option value="農業推廣科">農業推廣科</option>
+                        <option value="樹林分場">樹林分場</option>
+                        <option value="新埔分場">新埔分場</option>
+                        <option value="五峰分場">五峰分場</option>
+                        <option value="秘書室">秘書室</option>
+                        <option value="人事室">人事室</option>
+                        <option value="主計室">主計室</option>
+                        <option value="其他">其他</option>
+                    </select>
+                </div>
+
+                <!-- 午餐 -->
+                <div>
+                    <label class="block text-sm font-bold text-slate-700 mb-3">3. 午餐需求</label>
+                    <div class="grid gap-3">
+                        <label class="flex items-center p-4 border-2 border-slate-100 rounded-xl cursor-pointer hover:bg-slate-50 transition">
+                            <input type="radio" name="lunch" value="葷" required class="w-5 h-5 text-blue-600">
+                            <span class="ml-3 text-lg">葷食便當</span>
+                        </label>
+                        <label class="flex items-center p-4 border-2 border-slate-100 rounded-xl cursor-pointer hover:bg-slate-50 transition">
+                            <input type="radio" name="lunch" value="素" class="w-5 h-5 text-blue-600">
+                            <span class="ml-3 text-lg">素食便當</span>
+                        </label>
+                        <label class="flex items-center p-4 border-2 border-slate-100 rounded-xl cursor-pointer hover:bg-slate-50 transition">
+                            <input type="radio" name="lunch" value="我在飲控不用便當" class="w-5 h-5 text-blue-600">
+                            <span class="ml-3 text-lg">我在飲控，不需要便當</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div id="statusMessage" class="hidden text-center p-4 rounded-lg font-bold"></div>
+
+                <button type="submit" id="submitBtn"
+                        class="w-full py-4 bg-blue-600 hover:bg-blue-700 text-white text-xl font-bold rounded-xl shadow-xl transform active:scale-95 transition-all">
+                    確認送出報名
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="text-center mt-12 text-slate-400 text-sm">
+        桃園區農業改良場 &copy; 115 AI 工作坊
+    </footer>
+
+    <script>
+        // --- 設定區 ---
+        // 已更換為您提供的 Google Apps Script 部署網址
+        const scriptURL = 'https://script.google.com/macros/s/AKfycbw1Ri00IZPyzkE9ArsDCPIwHHOmcDcwfRgWOz2v-HX23iXm3nujXHfjewqpDC_mjcg/exec'; 
+        // --------------
+
+        const form = document.getElementById('registrationForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const statusMsg = document.getElementById('statusMessage');
+
+        form.addEventListener('submit', e => {
+            e.preventDefault();
+            
+            submitBtn.disabled = true;
+            submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin mr-2"></i> 正在傳送...';
+            showStatus('正在處理報名資訊，請稍候...', 'info');
+
+            const formData = new FormData(form);
+            
+            fetch(scriptURL, { 
+                method: 'POST', 
+                body: new URLSearchParams(formData),
+                mode: 'no-cors' 
+            })
+            .then(() => {
+                showStatus('報名成功！我們當天見。', 'success');
+                form.reset();
+                submitBtn.disabled = false;
+                submitBtn.innerText = '確認送出報名';
+            })
+            .catch(error => {
+                showStatus('傳送發生錯誤，請檢查網路連線或稍後再試。', 'error');
+                console.error('Error!', error);
+                submitBtn.disabled = false;
+                submitBtn.innerText = '重新送出';
+            });
+        });
+
+        function showStatus(msg, type) {
+            statusMsg.classList.remove('hidden', 'bg-red-100', 'text-red-700', 'bg-green-100', 'text-green-700', 'bg-blue-100', 'text-blue-700');
+            statusMsg.innerText = msg;
+            
+            if (type === 'error') {
+                statusMsg.classList.add('bg-red-100', 'text-red-700');
+            } else if (type === 'success') {
+                statusMsg.classList.add('bg-green-100', 'text-green-700');
+            } else {
+                statusMsg.classList.add('bg-blue-100', 'text-blue-700');
+            }
+            statusMsg.classList.remove('hidden');
+        }
+    </script>
+</body>
+</html>
